@@ -1,0 +1,480 @@
+/* ========================================= */
+/* RESET */
+/* ========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:url('fondo.png');
+    background-size:1200px auto;
+    background-repeat:no-repeat;
+    background-position:center top;
+    background-color:#021027;
+    color:white;
+    min-height:100vh;
+}
+
+/* ========================================= */
+/* CONTENEDOR */
+/* ========================================= */
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ========================================= */
+/* HEADER */
+/* ========================================= */
+
+header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    margin-bottom:20px;
+}
+
+.logo{
+    width:260px;
+    max-width:100%;
+    height:auto;
+}
+
+.wifi{
+    width:70px;
+    height:auto;
+    position:absolute;
+    right:0;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+/* ========================================= */
+/* HERO */
+/* ========================================= */
+
+.hero{
+    text-align:center;
+    margin-top:20px;
+}
+
+.hero h3{
+    color:#00a2ff;
+    letter-spacing:4px;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:90px;
+    line-height:.9;
+    font-weight:900;
+}
+
+.hero h1 span{
+    color:#00a2ff;
+}
+
+.hero h2{
+    margin-top:15px;
+    font-size:34px;
+    font-weight:700;
+}
+
+/* ========================================= */
+/* TV */
+/* ========================================= */
+
+.tv-section{
+    text-align:center;
+    margin-top:25px;
+}
+
+.tv{
+    width:100%;
+    max-width:700px;
+    height:auto;
+    filter:drop-shadow(0 0 20px #008cff);
+}
+
+/* ========================================= */
+/* CARD PRINCIPAL */
+/* ========================================= */
+
+.card{
+    margin-top:20px;
+    background:rgba(0,20,60,.85);
+    border:2px solid #00a2ff;
+    border-radius:20px;
+    padding:25px;
+    backdrop-filter:blur(5px);
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.row p{
+    color:#00a2ff;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.counter{
+    font-size:42px;
+    font-weight:900;
+    color:#00a2ff;
+}
+
+/* ========================================= */
+/* LOCALIDAD */
+/* ========================================= */
+
+.localidad-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.mini-icon{
+    width:22px;
+    height:22px;
+    object-fit:contain;
+    flex-shrink:0;
+}
+
+/* ========================================= */
+/* CARGAR PARTICIPANTES */
+/* ========================================= */
+
+.upload-container{
+    margin:20px 0;
+    text-align:center;
+}
+
+#csvFile{
+    display:none;
+}
+
+.upload-btn{
+    display:block;
+    width:100%;
+    padding:18px;
+    border-radius:12px;
+    background:#0b254f;
+    border:2px solid #00a2ff;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.upload-btn:hover{
+    background:#00a2ff;
+    transform:translateY(-2px);
+}
+
+
+
+/* ========================================= */
+/* BOTON SORTEO */
+/* ========================================= */
+
+button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(
+        180deg,
+        #1bbcff,
+        #008cff
+    );
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.02);
+}
+
+button:disabled{
+    opacity:.5;
+    cursor:not-allowed;
+}
+
+/* ========================================= */
+/* GANADOR */
+/* ========================================= */
+
+.winner{
+    margin-top:25px;
+    text-align:center;
+    background:rgba(0,20,60,.85);
+    border:2px solid #00a2ff;
+    border-radius:20px;
+    padding:25px;
+}
+
+.winner h2{
+    margin-bottom:15px;
+}
+
+#winnerNumber{
+    font-size:80px;
+    font-weight:900;
+    color:#00a2ff;
+    margin-bottom:10px;
+}
+
+.hidden{
+    display:none;
+}
+
+/* ========================================= */
+/* TARJETAS INFERIORES */
+/* ========================================= */
+
+.info{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.info-card{
+    background:rgba(0,20,60,.55);
+    border:1px solid rgba(0,162,255,.4);
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.info-card:hover{
+    border-color:#00a2ff;
+    transform:translateY(-3px);
+}
+
+.info-card h4{
+    margin-bottom:8px;
+}
+
+.info-card p{
+    color:#d2e5ff;
+    font-size:14px;
+}
+
+/* ========================================= */
+/* ICONOS */
+/* ========================================= */
+
+.info-icon{
+    width:48px;
+    height:48px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto 10px;
+    flex-shrink:0;
+}
+
+/* ========================================= */
+/* FOOTER */
+/* ========================================= */
+
+footer{
+    margin-top:40px;
+    padding-bottom:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.brand{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.social{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.social img{
+    width:35px;
+    height:35px;
+    object-fit:contain;
+    transition:.3s;
+}
+
+.social img:hover{
+    transform:scale(1.1);
+}
+
+/* ========================================= */
+/* CONFETTI */
+/* ========================================= */
+
+.confetti{
+    position:fixed;
+    width:10px;
+    height:10px;
+    top:-10px;
+    animation:fall linear forwards;
+    z-index:9999;
+}
+
+@keyframes fall{
+
+    to{
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+    }
+
+}
+
+/* ========================================= */
+/* RESPONSIVE */
+/* ========================================= */
+
+@media(max-width:768px){
+
+    .container{
+        padding:15px;
+    }
+
+    .logo{
+        width:180px;
+    }
+
+    .wifi{
+        width:50px;
+    }
+
+    .hero h1{
+        font-size:55px;
+    }
+
+    .hero h2{
+        font-size:24px;
+    }
+
+    .counter{
+        font-size:32px;
+    }
+
+    #winnerNumber{
+        font-size:50px;
+    }
+
+    .info{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .info-icon{
+        width:36px;
+        height:36px;
+    }
+
+    .mini-icon{
+        width:18px;
+        height:18px;
+    }
+
+    footer{
+        flex-direction:column;
+        gap:20px;
+    }
+
+}
+/* ========================================= */
+/* LOCALIDAD Y PARTICIPANTES */
+/* ========================================= */
+
+.row-tight{
+    margin-bottom:8px;
+}
+
+.row-tight p{
+    margin-top:-2px;
+    color:#00a2ff;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.row-compact{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+    margin-left: 20px;
+    padding-top:6px;
+}
+
+.participants-label{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.counter-box{
+    min-width:100px;
+    height:54px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border:2px solid #0d7cff;
+    border-radius:8px;
+
+    background:rgba(0,20,60,.35);
+
+    color:#00a2ff;
+    font-size:22px;
+    font-weight:900;
+
+    box-shadow:
+        inset 0 0 10px rgba(0,140,255,.15),
+        0 0 10px rgba(0,140,255,.12);
+
+    margin-right: 320px; /* Ajusta este valor */
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .participants-label{
+        font-size:14px;
+    }
+
+    .counter-box{
+        min-width:80px;
+        height:46px;
+        font-size:18px;
+    }
+
+}

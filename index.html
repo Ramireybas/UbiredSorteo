@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo Mundial - Ubired</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+
+            <img src="/logo.png"
+                 class="logo"
+                 alt="Ubired">
+
+            <img src="/wifi.png"
+                 class="wifi"
+                 alt="WiFi">
+
+        </header>
+
+        <!-- TITULO -->
+        <section class="hero">
+
+            <h3>SORTEO ESPECIAL</h3>
+
+            <h1>
+                PROMO<br>
+                <span>MUNDIAL</span>
+            </h1>
+
+            <h2>TV DE 55 PULGADAS</h2>
+
+        </section>
+
+        <!-- TV -->
+        <section class="tv-section">
+
+            <img src="/tv.png"
+                 class="tv"
+                 alt="TV">
+
+        </section>
+
+        <!-- TARJETA PRINCIPAL -->
+        <section class="card">
+<div class="row row-tight">
+
+    <div>
+
+        <div class="localidad-box">
+
+            <img src="/localidad.png"
+                 class="mini-icon"
+                 alt="Localidad">
+
+            <span>LOCALIDAD</span>
+
+        </div>
+
+        <p>General Alvarado</p>
+
+    </div>
+
+</div>
+
+<div class="row row-compact">
+
+    <div class="participants-label">
+
+        <img src="/personas.png"
+             class="mini-icon"
+             alt="Participantes">
+
+        <span>NÚMERO DE PARTICIPANTES</span>
+
+    </div>
+
+    <div id="participantsCount"
+         class="counter counter-box">
+
+        0
+
+    </div>
+
+</div>
+            <!-- CARGA CSV -->
+            <div class="upload-container">
+
+                <label for="csvFile"
+                       class="upload-btn">
+
+                    CARGAR PARTICIPANTES
+
+                </label>
+
+                <input type="file"
+                       id="csvFile"
+                       accept=".csv">
+
+
+            </div>
+
+            <!-- BOTON -->
+            <button id="drawButton" disabled>
+
+         <img src="/trofeo.png"
+                     class="info-icon"
+                     alt="trofeo">  REALIZAR SORTEO
+
+            </button>
+
+        </section>
+
+        <!-- GANADOR -->
+        <section id="winnerSection"
+                 class="winner hidden">
+
+            <h2>GANADOR</h2>
+
+            <div id="winnerNumber">
+
+                000000
+
+            </div>
+
+            <div id="dateTime"></div>
+
+        </section>
+
+        <!-- INFO -->
+        <section class="info">
+
+            <div class="info-card">
+
+                <img src="/personas.png"
+                     class="info-icon"
+                     alt="Participantes">
+
+                <h4>PARTICIPAN</h4>
+
+                <p>TODOS LOS CLIENTES ACTIVOS DE UBIRED</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <img src="/television.png"
+                     class="info-icon"
+                     alt="Premio">
+
+                <h4>PREMIO</h4>
+
+                <p>1 TELEVISIÓN DE 55 PULGADAS</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <img src="/calendario.png"
+                     class="info-icon"
+                     alt="Sorteo">
+
+                <h4>SORTEO</h4>
+
+                <p>Junio 2026</p>
+
+            </div>
+
+            <div class="info-card">
+
+                <img src="/candado.png"
+                     class="info-icon"
+                     alt="Privacidad">
+
+                <h4>CONFIDENCIALIDAD</h4>
+
+                <p>NO SE PUBLICARAN DATOS PERSONALES</p>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+
+            <div class="brand">
+
+                UBIRED
+
+            </div>
+
+            <div class="social">
+
+                <img src="/facebook.png"
+                     alt="Facebook">
+
+                <img src="/instagram.png"
+                     alt="Instagram">
+
+                <img src="/whatsapp.png"
+                     alt="WhatsApp">
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- AUDIO GANADOR -->
+    <audio id="winSound"
+           src="ganador.mp3">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
